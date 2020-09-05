@@ -1,1 +1,1 @@
-Home page
+[Privacy Policy](https://github.com/alexpdraper/reading-list/wiki/Privacy-Policy)
